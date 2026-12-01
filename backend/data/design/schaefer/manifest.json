@@ -1,0 +1,212 @@
+{
+  "commit": "634f676630929a71297852d01dd92a287103e861",
+  "files": [
+    {
+      "file": "schaefer/lh.Schaefer2018_100Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_100Parcels_7Networks_order.annot",
+      "sha256": "4c648453ee3de1041be3bc28d39621a6edc13a2ec046e493a765821ed3ab5052"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_100Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_100Parcels_7Networks_order.annot",
+      "sha256": "0cedc865047580df56e46186dc6416d8cf431cae104a1666ec8dc3efa761fb3c"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_100Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_100Parcels_17Networks_order.annot",
+      "sha256": "cc92db8dee0091ea3d19c265ca0e4387982f4d78e82ec9a1b227ee829d4c8fcc"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_100Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_100Parcels_17Networks_order.annot",
+      "sha256": "dfb63fc3244ba56b9609d4854a41e8cdd165c168b93b69ac2a60a0e7c4890f82"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_200Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_200Parcels_7Networks_order.annot",
+      "sha256": "c225937c31584c74d3e7c8fba7c17916ce4e730faa542ee61659041db136ac87"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_200Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_200Parcels_7Networks_order.annot",
+      "sha256": "5439cd1fb913cbb76366f9590b5733efcb7adf9cde25413f6e0b681ff0abdcf8"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_200Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_200Parcels_17Networks_order.annot",
+      "sha256": "7b83bd37b30ced55bacf21aa837404bca453fa6f1b2fa4b2d1d3cf185c4950db"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_200Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_200Parcels_17Networks_order.annot",
+      "sha256": "70a78d74b1be6110e0d272b8c82c08f284633f0f003148c743b480a7bf13f7f5"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_300Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_300Parcels_7Networks_order.annot",
+      "sha256": "3c19c737134f8763b82eb034d0ed088610c36e7ef79f2db8ceaf0a56a7eed605"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_300Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_300Parcels_7Networks_order.annot",
+      "sha256": "93b9e4605da47dac34fbf853a588c6de8bf832ccbc1f357e7c067b6e28e1c5eb"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_300Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_300Parcels_17Networks_order.annot",
+      "sha256": "37085e5259684960ecac1f4b8ddf71ae222b975030dc6c5a95daac56708bc773"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_300Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_300Parcels_17Networks_order.annot",
+      "sha256": "230cfae98b6d3d044a10339637443180745cfcc491bee422c909fabe0679fd8e"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_400Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_400Parcels_7Networks_order.annot",
+      "sha256": "351848da486c2b178ef825640c076fcbcf054095bed0c91d5854d2c593e5c1ee"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_400Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_400Parcels_7Networks_order.annot",
+      "sha256": "595444aecc3b59a8a6838b2e5c7f2052e88e25b1c5f833c5a6bdb984e3fa978f"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_400Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_400Parcels_17Networks_order.annot",
+      "sha256": "4121084967a6fb51bafe4ee1dd0e79aabfad90b20424866a6b46069efc1f2d51"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_400Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_400Parcels_17Networks_order.annot",
+      "sha256": "515c9de716435fcedf7062c8116fb4e039e74b21a37191fa715d6c7712b62dad"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_500Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_500Parcels_7Networks_order.annot",
+      "sha256": "198b498889470f5efc2d55ebb1a056e3a44a4015ddda6d96d30141b684342edb"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_500Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_500Parcels_7Networks_order.annot",
+      "sha256": "ee8951c4375feb922131a45121d949f274de976f41c7b79d081615978192ecb7"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_500Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_500Parcels_17Networks_order.annot",
+      "sha256": "283071bfba8adaf01543aa7f4eac20f8adb771dcee039d7b02b70d0944b64364"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_500Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_500Parcels_17Networks_order.annot",
+      "sha256": "b6245652fb6c0cae9bdce652befa1a169718e1f93f497994f4a120b4b71636db"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_600Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_600Parcels_7Networks_order.annot",
+      "sha256": "04aee1a4b66d8c7ea23fb294664c7caba0a5b1146ab5d9c3fb652ff4502917fe"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_600Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_600Parcels_7Networks_order.annot",
+      "sha256": "13d978858acbf27f1346b38b962d0215ae2e6633a1cdf098ce559dfe62578328"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_600Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_600Parcels_17Networks_order.annot",
+      "sha256": "dfc93d71adb4d257a95b5b5e1606b408e78e9089e3cdabf6f99b82a25bbd7a74"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_600Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_600Parcels_17Networks_order.annot",
+      "sha256": "580be858a4bbbf6a939d24e90300c75d211c28b7c2b1049ad82d1b5232b90dd9"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_700Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_700Parcels_7Networks_order.annot",
+      "sha256": "cfadc44ae66f08c20f64049ceaadbd58c65644d408d76a10dede0896f20c39c9"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_700Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_700Parcels_7Networks_order.annot",
+      "sha256": "05d324c8fb0d4f32d874a2f7d59add292f0dbfd052741d6f30afc040904e1033"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_700Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_700Parcels_17Networks_order.annot",
+      "sha256": "88b296e5032aa5e963b554d720966424e91ff039516537b08e0f9706fb4bba6a"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_700Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_700Parcels_17Networks_order.annot",
+      "sha256": "cf7dddfca687ad6cebd5df8d4887ef5fcf231e4f064cb363d30eb2b73cd69e1b"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_800Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_800Parcels_7Networks_order.annot",
+      "sha256": "9373e1dbbd545848f2e151e94610d2e226a6a4c9e404fd45b843205ec15187f2"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_800Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_800Parcels_7Networks_order.annot",
+      "sha256": "b3d981446ac1a46f82047e45cf3a3b78d1e1a07947a6b6faa2d13aaee8819f79"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_800Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_800Parcels_17Networks_order.annot",
+      "sha256": "8edcbb5b6457a97f121de14d0481639c4e11713a007a80a8418fb8da42e5f320"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_800Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_800Parcels_17Networks_order.annot",
+      "sha256": "6203e223181d4c4ee5ea6ef98e13ad181d532afda73acbfbe1908291a76bf0d9"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_900Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_900Parcels_7Networks_order.annot",
+      "sha256": "dab4b71272efb0b53b15e73d7f30336c9433407f03b796df309c60aecd60a90e"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_900Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_900Parcels_7Networks_order.annot",
+      "sha256": "59a2aff623b8689b3691ce959a0a5ad4284301fd38720a05301285c85db00f9b"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_900Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_900Parcels_17Networks_order.annot",
+      "sha256": "062ccd219b1d07ff8105c480a1fde43d0e36d091a622221480db251375cf60d4"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_900Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_900Parcels_17Networks_order.annot",
+      "sha256": "0bd43be1ed8a5b0c042da3ba0e7f74f3191114f9a9685afb9d4460959091cf06"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_1000Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_1000Parcels_7Networks_order.annot",
+      "sha256": "ae529bddcb84b3ea8c5d7fdf577326a1e4922c9e0439ddf20e4052cf0497681b"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_1000Parcels_7Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_1000Parcels_7Networks_order.annot",
+      "sha256": "f0c93933c447616aff151d312074ee82189cf5a6de2f889cbbc186c2f3f7b097"
+    },
+    {
+      "file": "schaefer/lh.Schaefer2018_1000Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/lh.Schaefer2018_1000Parcels_17Networks_order.annot",
+      "sha256": "e346917c712ceb5f33e99763f41a8a509d4e0ffc114630f700e41d65d672db48"
+    },
+    {
+      "file": "schaefer/rh.Schaefer2018_1000Parcels_17Networks_order.annot",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal/Parcellations/FreeSurfer5.3/fsaverage/label/rh.Schaefer2018_1000Parcels_17Networks_order.annot",
+      "sha256": "df512736af7551a92d472e8b7b13c44432d4b0fe0092ddf8e5778021e93f6dd9"
+    },
+    {
+      "file": "schaefer/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/ThomasYeoLab/CBIG/634f676630929a71297852d01dd92a287103e861/LICENSE.md",
+      "sha256": "0e38f0e8b304f13de2ce2911320faaa08ced178e031d3bbebc3e4769762e5f50"
+    }
+  ],
+  "source": "https://github.com/ThomasYeoLab/CBIG/tree/master/stable_projects/brain_parcellation/Schaefer2018_LocalGlobal",
+  "citation": "Schaefer et al. (2018), Cerebral Cortex. doi:10.1093/cercor/bhx179"
+}

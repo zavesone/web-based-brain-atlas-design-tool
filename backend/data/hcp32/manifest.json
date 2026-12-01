@@ -1,0 +1,60 @@
+{
+  "repository": "https://github.com/DiedrichsenLab/fs_LR_32",
+  "revision": "8ad85c20b95dcab5c8935a85eeb634b35db833ae",
+  "files": {
+    "fs_LR.32k.L.flat.surf.gii": {
+      "sha256": "1862739a2924032a9a19e95efa6024c494094c2f7851ae45b11d6bf2e38dfca4",
+      "bytes": 538686
+    },
+    "fs_LR.32k.L.pial.surf.gii": {
+      "sha256": "01900299913a73481234855dda1e14807ff26bc20300d7d6068e4502aebb50a9",
+      "bytes": 1097831
+    },
+    "fs_LR.32k.L.white.surf.gii": {
+      "sha256": "4ccd40f44dffeb3adc7da22262bfc02f9d036e7e035ce15a1cb53ba13f86cb2e",
+      "bytes": 1098874
+    },
+    "fs_LR.32k.L.inflated.surf.gii": {
+      "sha256": "375946dadb7d696377c2e7fa0a8372d3a61afda1db492b8bceea157f2d2de399",
+      "bytes": 723680
+    },
+    "fs_LR.32k.L.sphere.surf.gii": {
+      "sha256": "1846b053f870405466776d004d714cc1da0cec7361761c65a864782dd09f30a8",
+      "bytes": 562891
+    },
+    "fs_LR.32k.R.flat.surf.gii": {
+      "sha256": "db135bb704cd4ab0664fc2b4e97abef705f368948e4f514010905e850f9bf005",
+      "bytes": 527373
+    },
+    "fs_LR.32k.R.pial.surf.gii": {
+      "sha256": "d8c5e1febb26836c5c2477595f65098c835d9a255df5fad19d1d7b5016f03c4e",
+      "bytes": 1085192
+    },
+    "fs_LR.32k.R.white.surf.gii": {
+      "sha256": "223eea055b6e8c57159c72861d7a73917e172b3c2adcc0ff3dd0b27fc5e842f8",
+      "bytes": 1086051
+    },
+    "fs_LR.32k.R.inflated.surf.gii": {
+      "sha256": "cde04ebddf0043328894a27026a51d3060755c25163c046e821884ce10c1adf4",
+      "bytes": 710785
+    },
+    "fs_LR.32k.R.sphere.surf.gii": {
+      "sha256": "1a898433a9f1070e4e0435d4db966776ecc3291bfcd444efc7910aeffb91561c",
+      "bytes": 553052
+    },
+    "Glasser_2016.32k.L.label.gii": {
+      "sha256": "394e3c5d7342700dba10140a5304570a81590513f9e4ce8a3bc2117a57cf45a6",
+      "bytes": 30662
+    },
+    "Glasser_2016.32k.R.label.gii": {
+      "sha256": "6eb01e3424b5190ef71f5a04825d044c587af21181ddf22cc31f183ecab436fa",
+      "bytes": 30744
+    },
+    "fs_LR.32k.LR.MyelinMap_BC.dscalar.nii": {
+      "sha256": "7f9f23cd4d9b95d58c1f32d77489e6c8eddd50712f682d3302fa7e28f6750b41",
+      "bytes": 581776
+    }
+  },
+  "reference": "https://doi.org/10.1038/nature18933",
+  "hcp_terms": "https://www.humanconnectome.org/study/hcp-young-adult/data-use-terms"
+}

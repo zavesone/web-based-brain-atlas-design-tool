@@ -1,0 +1,54 @@
+{
+  "hcp_revision": "6d695803a342f51660a381f703d0e22b2ffe4779",
+  "riken_revision": "36b1705ce0d3eaabcdb6fe36275b8b806fabc53d",
+  "files": {
+    "colin.cerebral.L.flat.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/Washington-University/HCPpipelines/6d695803a342f51660a381f703d0e22b2ffe4779/global/templates/standard_mesh_atlases/colin.cerebral.L.flat.164k_fs_LR.surf.gii",
+      "sha256": "65a2c0b1445913c0918a9048edde51abf1d5832b1117ffe7968ecd77e9704056",
+      "bytes": 2651457
+    },
+    "fsaverage.L_LR.spherical_std.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/Washington-University/HCPpipelines/6d695803a342f51660a381f703d0e22b2ffe4779/global/templates/standard_mesh_atlases/fsaverage.L_LR.spherical_std.164k_fs_LR.surf.gii",
+      "sha256": "6968ef7d9638de54ade78cdbb7f0c6f25025c60477f72456ab2fb77c53a85cfa",
+      "bytes": 3614784
+    },
+    "S1200.L.inflated_MSMAll.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/RIKEN-BCIL/bcil/36b1705ce0d3eaabcdb6fe36275b8b806fabc53d/data/HCP-S1200/MNINonLinear/S1200.L.inflated_MSMAll.164k_fs_LR.surf.gii",
+      "sha256": "40dd111e30ce8e2566f182f1f0e0e2dd7869d717a4642e76525762fd059afb3b",
+      "bytes": 3770942
+    },
+    "S1200.L.midthickness_MSMAll.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/RIKEN-BCIL/bcil/36b1705ce0d3eaabcdb6fe36275b8b806fabc53d/data/HCP-S1200/MNINonLinear/S1200.L.midthickness_MSMAll.164k_fs_LR.surf.gii",
+      "sha256": "bf21bf3d96d6cf9de40207defc0ad59e0feb6ce89750a127e792ac26a7a0fb72",
+      "bytes": 4667651
+    },
+    "colin.cerebral.R.flat.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/Washington-University/HCPpipelines/6d695803a342f51660a381f703d0e22b2ffe4779/global/templates/standard_mesh_atlases/colin.cerebral.R.flat.164k_fs_LR.surf.gii",
+      "sha256": "878c1104c9c80ef6f2fcac427d0a441b21585bcfc8e4abd3f086843ce153749d",
+      "bytes": 2541434
+    },
+    "fsaverage.R_LR.spherical_std.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/Washington-University/HCPpipelines/6d695803a342f51660a381f703d0e22b2ffe4779/global/templates/standard_mesh_atlases/fsaverage.R_LR.spherical_std.164k_fs_LR.surf.gii",
+      "sha256": "85e718e424a1d87521fb0f3942538db16d8c745fe5b9ee20405baac2aff1dbb1",
+      "bytes": 3492005
+    },
+    "S1200.R.inflated_MSMAll.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/RIKEN-BCIL/bcil/36b1705ce0d3eaabcdb6fe36275b8b806fabc53d/data/HCP-S1200/MNINonLinear/S1200.R.inflated_MSMAll.164k_fs_LR.surf.gii",
+      "sha256": "c24e34921883da15ef97a9fa162a786ceeb9d8537af24068d315ed533b45ecb8",
+      "bytes": 3646695
+    },
+    "S1200.R.midthickness_MSMAll.164k_fs_LR.surf.gii": {
+      "url": "https://raw.githubusercontent.com/RIKEN-BCIL/bcil/36b1705ce0d3eaabcdb6fe36275b8b806fabc53d/data/HCP-S1200/MNINonLinear/S1200.R.midthickness_MSMAll.164k_fs_LR.surf.gii",
+      "sha256": "b70a6732ec0ae4d639fe74d6e8f527c37c9c6c3a87148570dc09f6b675357dab",
+      "bytes": 4543932
+    },
+    "S1200.MyelinMap_BC_MSMAll.164k_fs_LR.dscalar.nii": {
+      "url": "https://raw.githubusercontent.com/Washington-University/HCPpipelines/6d695803a342f51660a381f703d0e22b2ffe4779/global/templates/StructuralQC/S1200.MyelinMap_BC_MSMAll.164k_fs_LR.dscalar.nii",
+      "sha256": "53e8b8953bb9f91146705b6414fd0845af3338839040bec65b65103369c4cf4e",
+      "bytes": 3089412
+    }
+  },
+  "scalar": "Native HCP S1200 MSMAll 164k myelin; not interpolated from 32k",
+  "labels": "Glasser 32k labels resampled by nearest neighbour on fs_LR spheres",
+  "hcp_terms": "https://www.humanconnectome.org/study/hcp-young-adult/data-use-terms"
+}

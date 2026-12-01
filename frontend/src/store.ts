@@ -3,12 +3,12 @@ import type { Selection } from "./types";
 export interface AppState {
   parcId: string;
   projection: string;
-  surface: "pial" | "inflated" | "sphere";
+  surface: "pial" | "inflated" | "sphere" | "midthickness";
   selection: Selection | null;
   hoverName: string | null;
   setParcId: (id: string) => void;
   setProjection: (id: string) => void;
-  setSurface: (s: "pial" | "inflated" | "sphere") => void;
+  setSurface: (s: "pial" | "inflated" | "sphere" | "midthickness") => void;
   setSelection: (s: Selection | null) => void;
   setHoverName: (n: string | null) => void;
 }
@@ -37,7 +37,7 @@ class VanillaStore {
       hoverName: null,
       setParcId: (id) => set({ parcId: id, selection: null }),
       setProjection: (id) => set({ projection: id }),
-      setSurface: (s: "pial" | "inflated" | "sphere") => set({ surface: s }),
+      setSurface: (s: "pial" | "inflated" | "sphere" | "midthickness") => set({ surface: s }),
       setSelection: (s) => set({ selection: s }),
       setHoverName: (n) => set({ hoverName: n }),
     };

@@ -24,3 +24,16 @@ pnpm-debug.log*
 .idea/
 .DS_Store
 *.sw?
+
+# Original HCP1065 archive (compact, documented display samples are bundled)
+backend/data/design/raw/
+*.part
+
+# Local runtimes, generated previews, caches, and service logs
+.cad_runtime/
+artifacts/
+backend/disk_cache/
+*.log
+.env
+.env.*
+!.env.example

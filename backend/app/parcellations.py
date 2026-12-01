@@ -16,9 +16,23 @@ class ParcellationMeta:
     label: str
     parc: str  # MNE annot parc name
     description: str
+    kind: str = "cortex"
+    family: str = "Cortical atlases"
+    projections: list[str] | None = None
+    source: str | None = None
 
 
 PARCELLATIONS: List[ParcellationMeta] = [
+    ParcellationMeta(
+        id="HCP164", label="Glasser · HCP fs_LR 164k", parc="Glasser_2016_164k",
+        description="Native 164k HCP S1200 myelin and surfaces, with Glasser labels resampled from 32k.",
+    ),
+    ParcellationMeta(
+        id="HCP32",
+        label="Glasser · HCP fs_LR 32k",
+        parc="Glasser_2016",
+        description="Native HCP atlas: 180 regions per hemisphere, BALSA-style flat surfaces and measured myelin map.",
+    ),
     ParcellationMeta(
         id="aparc",
         label="Desikan-Killiany (aparc)",
@@ -93,6 +107,8 @@ PARCELLATIONS: List[ParcellationMeta] = [
     ),
 ]
 
+from .design_atlases import catalog
+PARCELLATIONS.extend(ParcellationMeta(**record) for record in catalog())
 PARC_BY_ID: Dict[str, ParcellationMeta] = {p.id: p for p in PARCELLATIONS}
 
 
@@ -126,6 +142,17 @@ def load_parcellation(parc_id: str) -> ParcellationData:
     if parc_id not in PARC_BY_ID:
         raise KeyError(f"Unknown parcellation: {parc_id}")
     meta = PARC_BY_ID[parc_id]
+    from . import design_atlases as design
+    if parc_id.startswith("Schaefer_") or design.is_native(parc_id):
+        hemis = ["whole"] if design.is_native(parc_id) else ["lh", "rh"]
+        regions = [r for hemi in hemis for r in design.labels(parc_id, hemi)[1]]
+        return ParcellationData(meta.id, meta.label, meta.parc, len(regions), hemis, regions)
+    if parc_id in ("HCP32", "HCP164"):
+        from .hcp import load_labels, density_for
+        regions = [Region(rid, name, hemi, rgba, vertices)
+                   for hemi in ("lh", "rh")
+                   for rid, name, rgba, vertices in load_labels(hemi, density_for(parc_id))[1]]
+        return ParcellationData(meta.id, meta.label, meta.parc, len(regions), ["lh", "rh"], regions)
     ensure_fsaverage()
     subjects_dir = str(fsaverage_dir().parent)
     labels = mne.read_labels_from_annot(
@@ -178,6 +205,12 @@ def build_vertex_label_map(parc_id: str, hemi: str) -> np.ndarray:
     value = region_id for that vertex, or 0 for unassigned vertices.
     Used to build per-vertex color buffers on the frontend.
     """
+    from . import design_atlases as design
+    if parc_id.startswith("Schaefer_") or design.is_native(parc_id):
+        return design.labels(parc_id, hemi)[0]
+    if parc_id in ("HCP32", "HCP164"):
+        from .hcp import load_labels, density_for
+        return load_labels(hemi, density_for(parc_id))[0]
     pd = load_parcellation(parc_id)
     # Determine vertex count from the sphere surface (shared with pial/inflated).
     from .surfaces import load_surface

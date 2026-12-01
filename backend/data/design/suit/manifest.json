@@ -1,0 +1,69 @@
+{
+  "surface_commit": "3d20055022e5339687f412da92979520c7568da2",
+  "atlas_commit": "6857dfa732de6dd60c94da2f84d0b15ccf316618",
+  "files": [
+    {
+      "file": "suit/FLAT.surf.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/SUITPy/3d20055022e5339687f412da92979520c7568da2/SUITPy/surfaces/FLAT.surf.gii",
+      "sha256": "d8488577913047da8b0a47c2756f69e9383a4a476c4afc5d19f1f78e3d379e0d"
+    },
+    {
+      "file": "suit/PIAL_SUIT.surf.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/SUITPy/3d20055022e5339687f412da92979520c7568da2/SUITPy/surfaces/PIAL_SUIT.surf.gii",
+      "sha256": "9096cce11610da68b1f9c4682cbb113f67cfd3a34272b55268a924ec94be196a"
+    },
+    {
+      "file": "suit/WHITE_SUIT.surf.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/SUITPy/3d20055022e5339687f412da92979520c7568da2/SUITPy/surfaces/WHITE_SUIT.surf.gii",
+      "sha256": "9d1f7c16c543e797759848c2d6612851d339dbdc055fc661861cc36afeb956d1"
+    },
+    {
+      "file": "suit/atl-Anatom_dseg.label.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Diedrichsen_2009/atl-Anatom_dseg.label.gii",
+      "sha256": "0156d64b57fdaa9f005dedcece5d20846233d634af40af905a022484d4a040e7"
+    },
+    {
+      "file": "suit/atl-Anatom.tsv",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Diedrichsen_2009/atl-Anatom.tsv",
+      "sha256": "dc682c847972bd37badaa979526cf22a25bc79cdf50f4f49c107391c517fe7ad"
+    },
+    {
+      "file": "suit/atl-Buckner7_dseg.label.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Buckner_2011/atl-Buckner7_dseg.label.gii",
+      "sha256": "a4999e961c0ae39d7226273176e31074706a94df30d1f93c50772ac8fbab47bf"
+    },
+    {
+      "file": "suit/atl-Buckner7.tsv",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Buckner_2011/atl-Buckner7.tsv",
+      "sha256": "51afccd0fbda343ec78e0d5d89b5b9adcbdb09f48ed352b97bf769d083d9194a"
+    },
+    {
+      "file": "suit/atl-Buckner17_dseg.label.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Buckner_2011/atl-Buckner17_dseg.label.gii",
+      "sha256": "761e95a41d0c54ee166ead921fe2dc4860fbdc28cf6749ff0fbff625dbefee01"
+    },
+    {
+      "file": "suit/atl-Buckner17.tsv",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/Buckner_2011/atl-Buckner17.tsv",
+      "sha256": "7a517d0fa0c947673087ddf3d04af7a85ef01d5e8336923448e95db19a0538d2"
+    },
+    {
+      "file": "suit/atl-MDTB10_dseg.label.gii",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/King_2019/atl-MDTB10_dseg.label.gii",
+      "sha256": "ea4df0c7183b9b66e3df18afe4735207d08ce415961791c2ff4170eab805251f"
+    },
+    {
+      "file": "suit/atl-MDTB10.tsv",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/cerebellar_atlases/6857dfa732de6dd60c94da2f84d0b15ccf316618/King_2019/atl-MDTB10.tsv",
+      "sha256": "c51b7795f1993c27aa0de8de6c09d0837d61d71afae37abc5aaa78b91214a404"
+    },
+    {
+      "file": "suit/SUITPy-LICENSE",
+      "url": "https://raw.githubusercontent.com/DiedrichsenLab/SUITPy/3d20055022e5339687f412da92979520c7568da2/LICENSE",
+      "sha256": "7fbfc801e3c369d69b89a7512038606ae138b8ac406611b291e96dbe92493b2c"
+    }
+  ],
+  "source": "https://www.diedrichsenlab.org/imaging/suit_flatmap.htm",
+  "citation": "Diedrichsen & Zotow (2015). doi:10.1371/journal.pone.0133402",
+  "description": "Native SUIT whole-cerebellum group surfaces; not an individual folial reconstruction. Anatomical lobules (Diedrichsen 2009), Buckner 7/17 networks (2011), MDTB 10 regions (King 2019)."
+}

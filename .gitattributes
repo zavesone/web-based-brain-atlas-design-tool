@@ -1,0 +1,5 @@
+# Preserve downloaded reference data exactly: manifests pin SHA-256 digests.
+backend/data/** -text
+brain-atlas-site/public/data/** -text
+*.hdr -text
+*.glb -text

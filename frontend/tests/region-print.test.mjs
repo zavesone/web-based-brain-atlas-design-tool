@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as THREE from 'three';
+import {attachRegionVisibility} from '../src/region-visibility.ts';
+import {attachRegionPrint,updateRegionPrint} from '../src/region-print.ts';
+
+test('3D raster shader preserves region clipping and geometry while replacing the chosen surface colors with ink',()=>{
+  const geometry=new THREE.BufferGeometry();
+  const positions=new Float32Array([0,0,0,1,0,0,0,1,0]);
+  geometry.setAttribute('position',new THREE.BufferAttribute(positions,3));
+  const ids=new Int32Array([7,7,9]);
+  const material=new THREE.MeshStandardMaterial({vertexColors:true});
+  attachRegionVisibility(geometry,material,ids);
+  attachRegionPrint(geometry,material);
+  updateRegionPrint(geometry,ids,new Map([[7,{color:[.9,.9,.9],pattern:{type:'dots',ink:[0,0,0],size:6,density:.5}}]]));
+  const attr=geometry.getAttribute('aPrintPattern');
+  assert.equal(attr.getX(0),1);
+  assert.equal(attr.getX(1),1);
+  assert.equal(attr.getX(2),0);
+  assert.deepEqual(geometry.getAttribute('position').array,positions);
+  const shader={uniforms:{},vertexShader:'void main() {\n#include <begin_vertex>\n}',fragmentShader:'void main() {\n#include <color_fragment>\n}'};
+  material.onBeforeCompile(shader,{});
+  assert.match(shader.fragmentShader,/if \(vRegionVisible < 0.5\) discard/);
+  assert.match(shader.fragmentShader,/diffuseColor.rgb=mix/);
+  assert.match(shader.vertexShader,/vPrintNormal=normal/);
+  for(const plane of ['xy','xz','yz']) assert.ok(shader.fragmentShader.includes(`vPrintPoint.${plane}`));
+  assert.equal(shader.uniforms.uPrintDensity,material.userData.regionPrint.uPrintDensity);
+  assert.equal(shader.uniforms.uPrintDotScale,material.userData.regionPrint.uPrintDotScale);
+  material.userData.regionPrint.uPrintDotScale.value=.5;
+  assert.equal(shader.uniforms.uPrintDotScale.value,.5);
+  assert.match(shader.fragmentShader,/sqrt\(density \/ 3.14159265359\)\*dotScale/);
+  assert.match(material.customProgramCacheKey(),/visibility.*print/);
+  updateRegionPrint(geometry,ids,new Map());
+  assert.ok([...attr.array].every(v=>v===0));
+  geometry.dispose();material.dispose();
+});

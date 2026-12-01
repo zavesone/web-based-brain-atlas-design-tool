@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from typing import Dict, List, Tuple
 
+import mne
 import numpy as np
 from scipy.spatial import Delaunay
 
@@ -19,12 +20,25 @@ def _decimate_indices(n: int, target: int) -> np.ndarray:
     return idx
 
 
+def _compact_patch(rrs: np.ndarray, faces: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Keep the native cut mesh and the source IDs used for parcellation labels.
+
+    MNE returns coordinates for the entire sphere, with zeros outside the patch.
+    Source vertex numbers cannot be divided by a sampling stride: their ordering
+    is unrelated to distance in the flattened surface.
+    """
+    source_ids, inverse = np.unique(faces, return_inverse=True)
+    uv = (rrs[source_ids, :2] / 100.0).astype(np.float64)
+    return uv, inverse.reshape(-1, 3).astype(np.int64), source_ids
+
+
 def build_lowres_flatmap(
     parc_id: str,
     projection: str,
     target_vertices_per_hemi: int = 8000,
+    overlay: str = "regions",
 ) -> dict:
-    """Build a low-resolution 2D flat-map suitable for browser rendering.
+    """Build an adjustable-detail 2D flat-map suitable for browser rendering.
 
     For each hemisphere:
       1. project all sphere vertices to 2D with the chosen projection.
@@ -33,17 +47,17 @@ def build_lowres_flatmap(
       4. assign each subsampled vertex the region id of its source vertex
          (from the full-res parcellation label map).
       5. fill region ids for triangles by majority vote (robust to seams).
+    Anatomical flat patches instead retain their native triangles and source
+    vertex labels at every setting, preserving cuts and the outer contour.
     Returns a JSON-serialisable dict.
     """
+    from . import hcp
+    hcp.validate_mode(parc_id, projection, overlay)
+    from . import design_atlases as design
+    if design.is_native(parc_id):
+        return design.flatmap_response(parc_id, projection)
+    density = hcp.density_for(parc_id)
     pd = load_parcellation(parc_id)
-    region_table = {
-        r.region_id: {
-            "name": r.name,
-            "hemisphere": r.hemisphere,
-            "rgba": r.rgba,
-        }
-        for r in pd.regions
-    }
     # Map (hemi, region_id) -> contiguous local index for the off-screen id buffer.
     local_id_maps: Dict[str, Dict[int, int]] = {}
     for r in pd.regions:
@@ -54,14 +68,24 @@ def build_lowres_flatmap(
     layout_inputs: Dict[str, np.ndarray] = {}
     out_hemis: Dict[str, dict] = {}
     for hemi in ("lh", "rh"):
-        sphere_verts, _ = load_surface("sphere", hemi)
-        uv_full = project_hemisphere(projection, sphere_verts, hemi)
-        sub_idx = _decimate_indices(sphere_verts.shape[0], target_vertices_per_hemi)
-        uv_sub = uv_full[sub_idx]
-
-        # Delaunay triangulation in 2D.
-        tri = Delaunay(uv_sub)
-        faces = tri.simplices  # (M,3) int
+        if projection == "hcp_flat":
+            coords, patch_faces = hcp.load_surface("flat", hemi, density)
+            uv_sub, faces, sub_idx = _compact_patch(coords, patch_faces)
+        elif projection == "flat_patch":
+            from .config import fsaverage_dir
+            patch_path = str(fsaverage_dir() / "surf" / f"{hemi}.cortex.patch.flat")
+            rrs, patch_faces, _ = mne.surface._read_patch(patch_path)
+            # Anatomical cuts must retain their original connectivity, including
+            # holes and the outer contour. Always use native detail for this mode.
+            uv_sub, faces, sub_idx = _compact_patch(rrs, patch_faces)
+        else:
+            sphere_verts, _ = (hcp.load_surface("sphere", hemi, density) if parc_id in hcp.ATLAS_IDS
+                               else load_surface("sphere", hemi))
+            uv_full = project_hemisphere(projection, sphere_verts, hemi)
+            sub_idx = _decimate_indices(sphere_verts.shape[0], target_vertices_per_hemi)
+            uv_sub = uv_full[sub_idx]
+            tri = Delaunay(uv_sub)
+            faces = tri.simplices  # (M,3) int
 
         # Region ids for subsampled vertices.
         label_map = build_vertex_label_map(parc_id, hemi)
@@ -108,6 +132,10 @@ def build_lowres_flatmap(
             "vertex_local_ids": vert_local.tolist(),
             "face_local_ids": tri_local.tolist(),
         }
+        if overlay == "myelin":
+            colors, values, _ = hcp.myelin_colors(hemi, sub_idx, density)
+            out_hemis[hemi]["colors"] = colors.tolist()
+            out_hemis[hemi]["scalar_values"] = values
 
     # Compute layout (same logic as projections.compute_flatmap_layout) using
     # the subsampled uvs, then bake the offset into uv so the frontend can use
@@ -138,9 +166,11 @@ def build_lowres_flatmap(
         )
 
     return {
+        "overlay": overlay,
+        "scalar": hcp.load_myelin(density)[1] if overlay == "myelin" else None,
         "parc_id": parc_id,
         "projection": projection,
-        "n_vertices_per_hemi": target_vertices_per_hemi,
+        "n_vertices_per_hemi": max(len(h["uv"]) for h in out_hemis.values()),
         "hemispheres": out_hemis,
         "layout": layout,
         "regions": regions,

@@ -5,7 +5,7 @@ from typing import Callable, Dict, List, Tuple
 
 import numpy as np
 
-PROJECTION_IDS = ("mollweide", "equirectangular", "robinson", "orthographic")
+PROJECTION_IDS = ("mollweide", "flat_patch", "hcp_flat", "equirectangular", "robinson", "orthographic", "suit_flat", "tract_axial", "tract_coronal", "tract_sagittal")
 
 
 @dataclass(frozen=True)
@@ -17,9 +17,19 @@ class ProjectionMeta:
 
 PROJECTIONS: List[ProjectionMeta] = [
     ProjectionMeta(
+        id="hcp_flat",
+        label="HCP Flat · BALSA",
+        description="Native cut fs_LR 32k reference flat surfaces, paired with the HCP atlas.",
+    ),
+    ProjectionMeta(
         id="mollweide",
         label="Mollweide",
         description="Equal-area pseudo-cylindrical oval projection (classic world-map look).",
+    ),
+    ProjectionMeta(
+        id="flat_patch",
+        label="FreeSurfer Anatomical Flatmap (Flat Patch)",
+        description="Authentic anatomical cortical cut flat patch (as seen in BALSA / Caret).",
     ),
     ProjectionMeta(
         id="equirectangular",
@@ -38,6 +48,12 @@ PROJECTIONS: List[ProjectionMeta] = [
     ),
 ]
 
+PROJECTIONS.extend([
+    ProjectionMeta("suit_flat", "SUIT · Cerebellum flatmap", "Native cut whole-cerebellum group flatmap."),
+    ProjectionMeta("tract_axial", "Tracts · Axial (XY)", "Top projection of sampled HCP1065 trajectories."),
+    ProjectionMeta("tract_coronal", "Tracts · Coronal (XZ)", "Front projection of sampled HCP1065 trajectories."),
+    ProjectionMeta("tract_sagittal", "Tracts · Sagittal (YZ)", "Side projection of sampled HCP1065 trajectories."),
+])
 PROJ_BY_ID: Dict[str, ProjectionMeta] = {p.id: p for p in PROJECTIONS}
 
 
@@ -180,8 +196,18 @@ def project_orthographic(
     return np.stack([x, y], axis=1)
 
 
+def project_flat_patch(
+    vertices: np.ndarray, hemi: str, central_meridian: float = 0.0
+) -> np.ndarray:
+    lon, lat = sphere_to_lonlat(vertices)
+    if hemi == "rh":
+        lon = -lon
+    return np.stack([lon, lat], axis=1)
+
+
 PROJECTORS: Dict[str, Callable[..., np.ndarray]] = {
     "mollweide": project_mollweide,
+    "flat_patch": project_flat_patch,
     "equirectangular": project_equirectangular,
     "robinson": project_robinson,
     "orthographic": project_orthographic,

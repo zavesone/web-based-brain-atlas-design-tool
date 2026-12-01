@@ -6,6 +6,7 @@ from typing import Dict, List, Tuple
 
 import numpy as np
 
+from .cache import disk_cache
 from .lowres import build_lowres_flatmap
 from .parcellations import load_parcellation
 from .projections import (
@@ -21,8 +22,6 @@ def _build_flatmap(parc_id: str, projection: str) -> FlatMap:
     uvs: Dict[str, np.ndarray] = {}
     faces_by_hemi: Dict[str, np.ndarray] = {}
     for hemi in ("lh", "rh"):
-        # Sphere vertices carry the spherical coordinates; pial/inflated share the
-        # same faces and vertex indices, so the same face array is reused.
         sphere_verts, sphere_faces = load_surface("sphere", hemi)
         uv = project_hemisphere(projection, sphere_verts, hemi)
         uvs[hemi] = uv
@@ -43,13 +42,6 @@ def _build_flatmap(parc_id: str, projection: str) -> FlatMap:
 
 @lru_cache(maxsize=40)
 def get_flatmap(parc_id: str, projection: str) -> FlatMap:
-    """Compute (and cache) the flat-map geometry for a parcellation + projection.
-
-    The flat-map geometry (uv + faces) is independent of the parcellation, but we
-    key by (parc_id, projection) so future per-parcellation clipping/seam choices
-    can plug in without changing the API.
-    """
-    # Validate parcellation id early for a clean 404.
     load_parcellation(parc_id)
     return _build_flatmap(parc_id, projection)
 
@@ -69,8 +61,21 @@ def flatmap_to_dict(fm: FlatMap) -> dict:
     }
 
 
+@disk_cache("flatmap_v4")
 @lru_cache(maxsize=40)
-def get_lowres_flatmap(parc_id: str, projection: str, target: int) -> dict:
-    """Compute and cache a browser-friendly low-resolution flat-map."""
+def _get_cortical_flatmap(parc_id: str, projection: str, target: int, overlay: str = "regions") -> dict:
+    """Compute and persistently disk-cache a browser-friendly low-resolution flat-map."""
     load_parcellation(parc_id)  # validate -> 404
-    return build_lowres_flatmap(parc_id, projection, target_vertices_per_hemi=target)
+    return build_lowres_flatmap(parc_id, projection, target_vertices_per_hemi=target, overlay=overlay)
+
+
+@disk_cache("design_flatmap_v2")
+def _get_design_flatmap(parc_id: str, projection: str, overlay: str) -> dict:
+    return build_lowres_flatmap(parc_id, projection, overlay=overlay)
+
+
+def get_lowres_flatmap(parc_id: str, projection: str, target: int, overlay: str = "regions") -> dict:
+    from .design_atlases import is_native
+    if is_native(parc_id):
+        return _get_design_flatmap(parc_id, projection, overlay)
+    return _get_cortical_flatmap(parc_id, projection, target, overlay)

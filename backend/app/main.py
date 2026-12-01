@@ -17,7 +17,7 @@ from .surfaces import SURFACE_NAMES, load_surface, decimate_surface, load_white_
 from . import hcp
 from . import design_atlases as design
 
-app = FastAPI(title="Brain Atlas Unwrap API", version="0.1.0")
+app = FastAPI(title="Web Based Brain Atlas Design Tool API", version="0.1.0")
 
 app.add_middleware(GZipMiddleware, minimum_size=1024, compresslevel=1)
 

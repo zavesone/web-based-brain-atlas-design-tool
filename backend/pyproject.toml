@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "brain-atlas-unwrap-backend"
+name = "web-based-brain-atlas-design-tool-backend"
 version = "0.1.0"
 description = "FastAPI backend serving MNE fsaverage parcellations, surfaces, and cartographic flat-maps"
 requires-python = ">=3.9"

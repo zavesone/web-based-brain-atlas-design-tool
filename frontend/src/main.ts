@@ -78,7 +78,7 @@ async function main(): Promise<void> {
 
   const header = el("div", "header");
   const title = el("div", "title");
-  title.textContent = "Brain Atlas Unwrap";
+  title.textContent = "Web Based Brain Atlas Design Tool";
   header.appendChild(title);
 
   const controls = el("div", "controls") as HTMLDivElement;

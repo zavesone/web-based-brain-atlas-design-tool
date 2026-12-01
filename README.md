@@ -1,8 +1,8 @@
-# Brain Atlas Unwrap
+# Web Based Brain Atlas Design Tool
 
 **Real scientific tools and data for design.**
 
-Brain Atlas Unwrap is a browser-based design tool built on real neuroscience
+Web Based Brain Atlas Design Tool is a browser-based design tool built on real neuroscience
 atlases, anatomical surfaces, and scientific visualization methods. It brings
 research data into a creative workflow: explore the brain in 3D, unfold its
 regions into maps, compose colors and textures, and export artwork for further

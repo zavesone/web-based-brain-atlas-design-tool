@@ -35,6 +35,30 @@ Native flat maps retain their source cuts and connectivity. Cartographic
 projections and head placement are artistic transformations of the scientific
 source material; the sections below explain their methods and limits.
 
+## Interface gallery
+
+**Atlas workspace.** Explore anatomical regions in synchronized 3D and 2D views.
+
+![Anatomical brain atlas and its two-dimensional cartographic map](docs/images/atlas-workspace.jpg)
+
+**Design palettes.** Turn atlas regions into compositions with solid colors and
+metallic gradients; export the map as editable SVG.
+
+![Black Acid Metal palette applied to the brain and flat map](docs/images/design-palettes.jpg)
+
+**Head projection and HDRI lighting.** Preview the cortical atlas on a head model
+and compare real lighting environments with matte or chrome materials.
+
+![Atlas projected onto a chrome head with HDRI environment controls](docs/images/head-hdri-lighting.jpg)
+
+The demo head is **Infinite / Lee Perry-Smith**, licensed CC BY 3.0;
+see [model attribution](frontend/public/models/LeePerrySmith_License.txt).
+
+**Measured HCP myelin.** Inspect the native S1200 164k T1w/T2w map on an inflated
+surface and the original cut flat surfaces, with a shared color scale.
+
+![HCP S1200 measured myelin in synchronized three-dimensional and native flat views](docs/images/hcp-myelin.jpg)
+
 ## Features
 
 - **HCP Myelin** preset: native HCP **fs_LR 164k** cut flat surfaces paired with
